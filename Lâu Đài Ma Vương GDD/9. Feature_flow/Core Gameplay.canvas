@@ -1,0 +1,340 @@
+{
+ "nodes": [
+  {
+   "id": "s",
+   "type": "text",
+   "text": "# [[1.1 Core Gameplay]]\nMở game",
+   "x": -120,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "room",
+   "type": "text",
+   "text": "Phòng tạo tài nguyên\n[[1.2 Room Mechanic]]",
+   "x": 240,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "gold",
+   "type": "text",
+   "text": "Gold",
+   "x": 600,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "pow",
+   "type": "text",
+   "text": "Power",
+   "x": 600,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "lust",
+   "type": "text",
+   "text": "Lust Essence",
+   "x": 600,
+   "y": 405,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "mana",
+   "type": "text",
+   "text": "Mana",
+   "x": 600,
+   "y": 635,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "up",
+   "type": "text",
+   "text": "**Button Upgrade**",
+   "x": 970,
+   "y": -40,
+   "width": 220,
+   "height": 80,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "pill"
+   },
+   "color": "#4cc2b0"
+  },
+  {
+   "id": "raid",
+   "type": "text",
+   "text": "Stage Raid\n[[1.4 Stage Raid]]",
+   "x": 960,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "touch",
+   "type": "text",
+   "text": "**Button Touch, Gift**",
+   "x": 970,
+   "y": 420,
+   "width": 220,
+   "height": 80,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "pill"
+   },
+   "color": "#4cc2b0"
+  },
+  {
+   "id": "altar",
+   "type": "text",
+   "text": "Popup Altar\n[[3.1 Summon Altar]]",
+   "x": 960,
+   "y": 635,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "parallelogram"
+   },
+   "color": "#f08a59"
+  },
+  {
+   "id": "lv",
+   "type": "text",
+   "text": "Phòng +1 Level",
+   "x": 1320,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "girl",
+   "type": "text",
+   "text": "Nhân vật gia nhập",
+   "x": 1320,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "aff",
+   "type": "text",
+   "text": "Affection tăng\n[[2.1 Affection]]",
+   "x": 1320,
+   "y": 405,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "item",
+   "type": "text",
+   "text": "Phụ kiện, bình tăng tốc",
+   "x": 1320,
+   "y": 635,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "buff",
+   "type": "text",
+   "text": "Sản lượng cao hơn",
+   "x": 1680,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "pres",
+   "type": "text",
+   "text": "Thắng Boss 25\n[[3.2 Prestige]]",
+   "x": 1680,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "parallelogram"
+   },
+   "color": "#f08a59"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "s",
+   "fromSide": "right",
+   "toNode": "room",
+   "toSide": "left"
+  },
+  {
+   "id": "e1",
+   "fromNode": "room",
+   "fromSide": "right",
+   "toNode": "gold",
+   "toSide": "left"
+  },
+  {
+   "id": "e2",
+   "fromNode": "room",
+   "fromSide": "right",
+   "toNode": "pow",
+   "toSide": "left"
+  },
+  {
+   "id": "e3",
+   "fromNode": "room",
+   "fromSide": "right",
+   "toNode": "lust",
+   "toSide": "left"
+  },
+  {
+   "id": "e4",
+   "fromNode": "room",
+   "fromSide": "right",
+   "toNode": "mana",
+   "toSide": "left"
+  },
+  {
+   "id": "e5",
+   "fromNode": "gold",
+   "fromSide": "right",
+   "toNode": "up",
+   "toSide": "left"
+  },
+  {
+   "id": "e6",
+   "fromNode": "pow",
+   "fromSide": "right",
+   "toNode": "raid",
+   "toSide": "left"
+  },
+  {
+   "id": "e7",
+   "fromNode": "lust",
+   "fromSide": "right",
+   "toNode": "touch",
+   "toSide": "left"
+  },
+  {
+   "id": "e8",
+   "fromNode": "mana",
+   "fromSide": "right",
+   "toNode": "altar",
+   "toSide": "left"
+  },
+  {
+   "id": "e9",
+   "fromNode": "up",
+   "fromSide": "right",
+   "toNode": "lv",
+   "toSide": "left"
+  },
+  {
+   "id": "e10",
+   "fromNode": "raid",
+   "fromSide": "right",
+   "toNode": "girl",
+   "toSide": "left"
+  },
+  {
+   "id": "e11",
+   "fromNode": "touch",
+   "fromSide": "right",
+   "toNode": "aff",
+   "toSide": "left"
+  },
+  {
+   "id": "e12",
+   "fromNode": "altar",
+   "fromSide": "right",
+   "toNode": "item",
+   "toSide": "left"
+  },
+  {
+   "id": "e13",
+   "fromNode": "lv",
+   "fromSide": "right",
+   "toNode": "buff",
+   "toSide": "left"
+  },
+  {
+   "id": "e14",
+   "fromNode": "girl",
+   "fromSide": "right",
+   "toNode": "buff",
+   "toSide": "left"
+  },
+  {
+   "id": "e15",
+   "fromNode": "aff",
+   "fromSide": "right",
+   "toNode": "buff",
+   "toSide": "left"
+  },
+  {
+   "id": "e16",
+   "fromNode": "item",
+   "fromSide": "right",
+   "toNode": "buff",
+   "toSide": "left"
+  },
+  {
+   "id": "e17",
+   "fromNode": "girl",
+   "fromSide": "right",
+   "toNode": "pres",
+   "toSide": "left"
+  },
+  {
+   "id": "e18",
+   "fromNode": "buff",
+   "fromSide": "bottom",
+   "toNode": "room",
+   "toSide": "bottom",
+   "label": "Lặp lại"
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "nodes": [
+  {
+   "id": "s",
+   "type": "text",
+   "text": "# [[1.4 Stage Raid]]\nMở Training Room",
+   "x": -120,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "tick",
+   "type": "text",
+   "text": "Power tích mỗi giây",
+   "x": 240,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "d1",
+   "type": "text",
+   "text": "Power đủ\nyêu cầu?",
+   "x": 600,
+   "y": -75,
+   "width": 240,
+   "height": 150,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "diamond"
+   },
+   "color": "#949eb2"
+  },
+  {
+   "id": "d2",
+   "type": "text",
+   "text": "Stage là\nBoss?",
+   "x": 960,
+   "y": -75,
+   "width": 240,
+   "height": 150,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "diamond"
+   },
+   "color": "#949eb2"
+  },
+  {
+   "id": "next",
+   "type": "text",
+   "text": "Stage +1",
+   "x": 1320,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "wait",
+   "type": "text",
+   "text": "Thanh chờ\n(Boss dừng ở 99%)",
+   "x": 600,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "scene",
+   "type": "text",
+   "text": "Cảnh gia nhập\n[[6.4 Recruit Scene Script]]",
+   "x": 960,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "pop",
+   "type": "text",
+   "text": "Popup New Heroine\n(Stage 20: quà Mana)",
+   "x": 1320,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "parallelogram"
+   },
+   "color": "#f08a59"
+  },
+  {
+   "id": "w",
+   "type": "text",
+   "text": "**Button Welcome**",
+   "x": 1690,
+   "y": 190,
+   "width": 220,
+   "height": 80,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "pill"
+   },
+   "color": "#4cc2b0"
+  },
+  {
+   "id": "d3",
+   "type": "text",
+   "text": "Stage 25?",
+   "x": 1680,
+   "y": -75,
+   "width": 240,
+   "height": 150,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "diamond"
+   },
+   "color": "#949eb2"
+  },
+  {
+   "id": "pr",
+   "type": "text",
+   "text": "Mở [[3.2 Prestige]]",
+   "x": 2040,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "s",
+   "fromSide": "right",
+   "toNode": "tick",
+   "toSide": "left"
+  },
+  {
+   "id": "e1",
+   "fromNode": "tick",
+   "fromSide": "right",
+   "toNode": "d1",
+   "toSide": "left"
+  },
+  {
+   "id": "e2",
+   "fromNode": "d1",
+   "fromSide": "right",
+   "toNode": "d2",
+   "toSide": "left",
+   "label": "Đủ"
+  },
+  {
+   "id": "e3",
+   "fromNode": "d1",
+   "fromSide": "bottom",
+   "toNode": "wait",
+   "toSide": "top",
+   "label": "Chưa"
+  },
+  {
+   "id": "e4",
+   "fromNode": "wait",
+   "fromSide": "bottom",
+   "toNode": "tick",
+   "toSide": "bottom",
+   "label": "Nâng phòng"
+  },
+  {
+   "id": "e5",
+   "fromNode": "d2",
+   "fromSide": "right",
+   "toNode": "next",
+   "toSide": "left",
+   "label": "Không"
+  },
+  {
+   "id": "e6",
+   "fromNode": "d2",
+   "fromSide": "bottom",
+   "toNode": "scene",
+   "toSide": "top",
+   "label": "Có"
+  },
+  {
+   "id": "e7",
+   "fromNode": "scene",
+   "fromSide": "right",
+   "toNode": "pop",
+   "toSide": "left"
+  },
+  {
+   "id": "e8",
+   "fromNode": "pop",
+   "fromSide": "right",
+   "toNode": "w",
+   "toSide": "left"
+  },
+  {
+   "id": "e9",
+   "fromNode": "w",
+   "fromSide": "top",
+   "toNode": "d3",
+   "toSide": "bottom"
+  },
+  {
+   "id": "e10",
+   "fromNode": "d3",
+   "fromSide": "right",
+   "toNode": "pr",
+   "toSide": "left",
+   "label": "Đúng"
+  },
+  {
+   "id": "e11",
+   "fromNode": "d3",
+   "fromSide": "bottom",
+   "toNode": "next",
+   "toSide": "bottom",
+   "label": "Không"
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "nodes": [
+  {
+   "id": "s",
+   "type": "text",
+   "text": "# [[2.1 Affection]]\nChọn nhân vật",
+   "x": -120,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "t",
+   "type": "text",
+   "text": "**Button Touch**",
+   "x": 250,
+   "y": -40,
+   "width": 220,
+   "height": 80,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "pill"
+   },
+   "color": "#4cc2b0"
+  },
+  {
+   "id": "g",
+   "type": "text",
+   "text": "**Button Gift**",
+   "x": 250,
+   "y": 190,
+   "width": 220,
+   "height": 80,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "pill"
+   },
+   "color": "#4cc2b0"
+  },
+  {
+   "id": "k",
+   "type": "text",
+   "text": "**Button Talk**",
+   "x": 250,
+   "y": 420,
+   "width": 220,
+   "height": 80,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "pill"
+   },
+   "color": "#4cc2b0"
+  },
+  {
+   "id": "say",
+   "type": "text",
+   "text": "Câu thoại theo Level",
+   "x": 600,
+   "y": 405,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "d",
+   "type": "text",
+   "text": "Đủ Lust\nEssence?",
+   "x": 600,
+   "y": -75,
+   "width": 240,
+   "height": 150,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "diamond"
+   },
+   "color": "#949eb2"
+  },
+  {
+   "id": "no",
+   "type": "text",
+   "text": "Button xám",
+   "x": 600,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "xp",
+   "type": "text",
+   "text": "Tăng XP\nPhản ứng của nhân vật",
+   "x": 960,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "d2",
+   "type": "text",
+   "text": "Đủ XP\nlên Level?",
+   "x": 1320,
+   "y": -75,
+   "width": 240,
+   "height": 150,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "diamond"
+   },
+   "color": "#949eb2"
+  },
+  {
+   "id": "c",
+   "type": "text",
+   "text": "Lv.2, Lv.3\nTrang phục và buff",
+   "x": 1680,
+   "y": -55,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  },
+  {
+   "id": "i",
+   "type": "text",
+   "text": "Lv.4, Lv.5\nPopup Invitation",
+   "x": 1680,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "parallelogram"
+   },
+   "color": "#f08a59"
+  },
+  {
+   "id": "ac",
+   "type": "text",
+   "text": "**Button Accept**",
+   "x": 2050,
+   "y": 190,
+   "width": 220,
+   "height": 80,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "pill"
+   },
+   "color": "#4cc2b0"
+  },
+  {
+   "id": "la",
+   "type": "text",
+   "text": "**Button Later**",
+   "x": 2050,
+   "y": 420,
+   "width": 220,
+   "height": 80,
+   "styleAttributes": {
+    "textAlign": "center",
+    "shape": "pill"
+   },
+   "color": "#4cc2b0"
+  },
+  {
+   "id": "gal",
+   "type": "text",
+   "text": "Cảnh trong\n[[2.3 Harem Gallery]]",
+   "x": 2400,
+   "y": 175,
+   "width": 240,
+   "height": 110,
+   "styleAttributes": {
+    "textAlign": "center"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "s",
+   "fromSide": "right",
+   "toNode": "t",
+   "toSide": "left"
+  },
+  {
+   "id": "e1",
+   "fromNode": "s",
+   "fromSide": "right",
+   "toNode": "g",
+   "toSide": "left"
+  },
+  {
+   "id": "e2",
+   "fromNode": "s",
+   "fromSide": "right",
+   "toNode": "k",
+   "toSide": "left"
+  },
+  {
+   "id": "e3",
+   "fromNode": "k",
+   "fromSide": "right",
+   "toNode": "say",
+   "toSide": "left"
+  },
+  {
+   "id": "e4",
+   "fromNode": "t",
+   "fromSide": "right",
+   "toNode": "d",
+   "toSide": "left"
+  },
+  {
+   "id": "e5",
+   "fromNode": "g",
+   "fromSide": "right",
+   "toNode": "d",
+   "toSide": "left"
+  },
+  {
+   "id": "e6",
+   "fromNode": "d",
+   "fromSide": "right",
+   "toNode": "xp",
+   "toSide": "left",
+   "label": "Đủ"
+  },
+  {
+   "id": "e7",
+   "fromNode": "d",
+   "fromSide": "bottom",
+   "toNode": "no",
+   "toSide": "top",
+   "label": "Thiếu"
+  },
+  {
+   "id": "e8",
+   "fromNode": "xp",
+   "fromSide": "right",
+   "toNode": "d2",
+   "toSide": "left"
+  },
+  {
+   "id": "e9",
+   "fromNode": "d2",
+   "fromSide": "right",
+   "toNode": "c",
+   "toSide": "left",
+   "label": "Có"
+  },
+  {
+   "id": "e10",
+   "fromNode": "d2",
+   "fromSide": "right",
+   "toNode": "i",
+   "toSide": "left",
+   "label": "Có"
+  },
+  {
+   "id": "e11",
+   "fromNode": "i",
+   "fromSide": "right",
+   "toNode": "ac",
+   "toSide": "left"
+  },
+  {
+   "id": "e12",
+   "fromNode": "i",
+   "fromSide": "right",
+   "toNode": "la",
+   "toSide": "left"
+  },
+  {
+   "id": "e13",
+   "fromNode": "ac",
+   "fromSide": "right",
+   "toNode": "gal",
+   "toSide": "left"
+  },
+  {
+   "id": "e14",
+   "fromNode": "la",
+   "fromSide": "right",
+   "toNode": "gal",
+   "toSide": "left",
+   "label": "Xem sau"
+  }
+ ]
+}

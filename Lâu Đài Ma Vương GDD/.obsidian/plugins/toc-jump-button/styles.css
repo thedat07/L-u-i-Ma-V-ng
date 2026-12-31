@@ -1,0 +1,70 @@
+.workspace-leaf-content[data-type="markdown"] .view-content {
+  position: relative;
+}
+
+.toc-jump-btn {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  z-index: 20;
+  padding: 4px 12px;
+  height: auto;
+  font-size: 13px;
+  border-radius: 8px;
+  background-color: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  color: var(--text-normal);
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+.block-language-toc .toc-tree,
+.block-language-toc .toc-tree ul {
+  list-style: none;
+  margin: 0;
+  padding-left: 1.4em;
+}
+
+.block-language-toc .toc-tree {
+  padding-left: 0.2em;
+}
+
+.block-language-toc li {
+  margin: 2px 0;
+}
+
+.block-language-toc li:not(:has(> details))::before {
+  content: "•";
+  color: var(--text-faint);
+  margin-right: 0.5em;
+}
+
+.block-language-toc summary {
+  cursor: default;
+}
+
+.block-language-toc summary::marker {
+  color: var(--text-faint);
+}
+
+.block-language-toc .toc-link {
+  color: var(--link-color);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.block-language-toc .toc-link:hover {
+  color: var(--link-color-hover);
+}
+
+.toc-jump-flash {
+  background-color: var(--text-highlight-bg);
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.toc-jump-btn:hover {
+  opacity: 1;
+  background-color: var(--interactive-hover);
+}

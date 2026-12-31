@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.hasTag("character")
+views:
+  - type: table
+    name: Nhân vật
+    order:
+      - file.name
+      - release
+      - role
+      - archetype
+      - age
+      - unlock
+      - job
+      - favorite_gift

@@ -1,0 +1,9 @@
+{
+  "id": "toc-jump-button",
+  "name": "TOC Jump Button",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Nút nổi ở góc trên bên trái mỗi doc, bấm để nhảy tới heading Mục lục.",
+  "author": "Roadside",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,32 @@
+/*
+ * canvas-roles.css - cho màu vai trò trên canvas đọc rõ ở theme tối.
+ * Luật màu ở `.claude/skills/document/references/canvas.md` §3, §9.
+ * Obsidian mặc định tô nền node có màu 7% và viền 70%, gần như không thấy.
+ * Snippet này tô nền đặc (22% màu pha nền canvas), viền đậm 2px, và vẽ lại viền cho diamond
+ * (Advanced Canvas cắt diamond bằng mask nên mất viền).
+ * Node màu hex: --canvas-color là mã hex. Node màu preset (1-6): --canvas-color là "r, g, b".
+ */
+.canvas-node.mod-canvas-color-custom {
+	--cr-solid: var(--canvas-color);
+	--cr-fill: color-mix(in srgb, var(--canvas-color) 22%, var(--canvas-background, var(--background-primary)));
+}
+.canvas-node.is-themed:not(.mod-canvas-color-custom) {
+	--cr-solid: rgb(var(--canvas-color));
+	--cr-fill: color-mix(in srgb, rgb(var(--canvas-color)) 22%, var(--canvas-background, var(--background-primary)));
+}
+.canvas-node.is-themed .canvas-node-container {
+	border-color: var(--cr-solid);
+	border-width: 2px;
+	background-color: var(--cr-fill);
+}
+.canvas-node.is-themed .canvas-node-content {
+	background-color: transparent;
+}
+/* diamond: Advanced Canvas vẽ viền bằng ::before với --border-color */
+.canvas-node[data-shape=diamond].is-themed {
+	--border-color: var(--cr-solid);
+	--border-width: 3px;
+}
+.canvas-node[data-shape=diamond].is-themed .canvas-node-container {
+	background-color: var(--cr-fill);
+}

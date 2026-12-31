@@ -1,0 +1,16 @@
+filters:
+  and:
+    - 'feature_id != ""'
+    - 'file.name != "Feature Spec Template"'
+views:
+  - type: table
+    name: Theo tier
+    groupBy:
+      property: tier
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - unlock_at
+      - depends_on
+      - last_updated
